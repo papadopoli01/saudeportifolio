@@ -1,0 +1,6 @@
+{
+  "name": "EcoSaúde Integrativa",
+  "description": "Landing page futurista e imersiva para profissionais de saúde e bem-estar, com design glassmorphism e animações fluidas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
